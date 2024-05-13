@@ -24,3 +24,5 @@ Welkom in de Wiki van leertaak: _"Pleasureable UI"_.
 
 [Integreren 🌎](https://github.com/TygoWolven/Sprint11-Pleasureable-UI/wiki/5.-Integreren-%F0%9F%8C%8E)
 > [Week 1,2 & 3](https://github.com/TygoWolven/Sprint11-Pleasureable-UI/wiki/5.-Integreren-%F0%9F%8C%8E#week-1-2--3)
+
+## Definitions of Done
