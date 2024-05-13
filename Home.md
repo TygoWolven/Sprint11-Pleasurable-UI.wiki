@@ -4,7 +4,8 @@ Welkom in de Wiki van leertaak: _"Pleasureable UI"_.
 
 [Analyseren 🔎](https://github.com/TygoWolven/Sprint11-Pleasureable-UI/wiki/1.-Analyseren-%F0%9F%94%8E)
 > [Week 1](https://github.com/TygoWolven/Sprint11-Pleasureable-UI/wiki/1.-Analyseren-%F0%9F%94%8E#week-1)<br>
->> [Sprintplanning](https://github.com/TygoWolven/Sprint11-Pleasureable-UI/wiki/1.-Analyseren-%F0%9F%94%8E#sprintplanning)
+>> [Sprintplanning](https://github.com/TygoWolven/Sprint11-Pleasureable-UI/wiki/1.-Analyseren-%F0%9F%94%8E#sprintplanning)<br>
+
 > [Week 2](https://github.com/TygoWolven/Sprint11-Pleasureable-UI/wiki/1.-Analyseren-%F0%9F%94%8E#week-2)<br>
 > [Week 3](https://github.com/TygoWolven/Sprint11-Pleasureable-UI/wiki/1.-Analyseren-%F0%9F%94%8E#week-3)
 
