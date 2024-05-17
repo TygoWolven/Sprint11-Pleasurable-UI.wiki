@@ -12,4 +12,5 @@ Omdat wij deze week een beetje een ruige start hadden, hebben wij een paar klein
 Wij moeten ons nog even focussen op het verdelen van verschillende taken. Denk hierbij aan het opzetten van meerdere Issues. En het inhalen van de kleine achterstand die we zijn opgelopen.
 
 **Hoe gaat de samenwerking? Wat gaat goed? Wat kan beter?**
-Lt
+De samenwerking in het begin van dit project verliep een beetje stroef. Dit kwam mede doordat ons team nog niet compleet was. Wat wel goed ging, is dat wij via Teams contact hebben gehad om elkaar op de hoogte te brengen van de opdracht. Volgende week willen wij graag standups gaan houden om de planning beter op orde te krijgen.
+ 
