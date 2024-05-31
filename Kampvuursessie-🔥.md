@@ -10,5 +10,6 @@ In de startweek hadden we een beetje een ruige start, hierdoor moesten wij een k
 De sprint-review zit er aan te komen, dus nu moeten we de laatste puntjes op de i zetten. We moeten even kijken wat haalbaar is om nog toe te voegen aan de website, en dan is het tijd om de presentatie voor te bereiden.
 
 **Hoe gaat de samenwerking? Wat gaat goed? Wat kan beter?** <br>
-De samenwerking in het begin van dit project verliep een beetje stroef. Dit kwam mede doordat ons team nog niet compleet was. Wat wel goed ging, is dat wij via Teams contact hebben gehad om elkaar op de hoogte te brengen van de opdracht. Volgende week willen wij graag standups gaan houden om de planning beter op orde te krijgen.
+De samenwerking in het begin van dit project verliep een beetje stroef. Dit kwam mede doordat ons team nog niet compleet was. Wat wel goed ging, is dat wij via Teams contact hebben gehad om elkaar op de hoogte te brengen van de opdracht. Verder in het project ging het samenwerken al een stuk beter, ons team was compleet en we hadden een duidelijke planning opgesteld. Voor de volgende keer kunnen we elkaar beter op de hoogte houden hoe ver iedereen is met het werken aan de taak.
+
  
